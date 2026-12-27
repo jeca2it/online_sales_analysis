@@ -7,7 +7,7 @@ from product_manager import ProductManager
 manager = ProductManager()
 
 # Dodavanje proizvoda
-product1 = Product("Laptop", 1500, 5)
+product1 = Product("Laptop", 1500, 7)
 product2 = Product("Mouse", 30, 20)
 product3 = Product("Keyboard", 80, 10)
 
@@ -15,9 +15,3 @@ manager.add_product(product1)
 manager.add_product(product2)
 manager.add_product(product3)
 
-# Prikaz svih proizvoda
-print("AVAILABLE PRODUCTS:")
-manager.display_products()
-
-# Prikaz ukupne vrednosti inventara
-print("Total inventory value:", manager.calculate_inventory_value(), "KM")
