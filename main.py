@@ -7,7 +7,7 @@ from product_manager import ProductManager
 manager = ProductManager()
 
 # Dodavanje proizvoda
-product1 = Product("Laptop", 1500, 5)
+product1 = Product("Laptop", 1500, 6)
 product2 = Product("Mouse", 30, 20)
 product3 = Product("Keyboard", 80, 10)
 
